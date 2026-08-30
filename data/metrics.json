@@ -1,0 +1,8 @@
+{
+  "dimension_scores": 1200,
+  "evaluation_records": 240,
+  "evaluation_runs": 2,
+  "model_responses": 120,
+  "pairwise_comparisons": 60,
+  "prompt_instances": 60
+}

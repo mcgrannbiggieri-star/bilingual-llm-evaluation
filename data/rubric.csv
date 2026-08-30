@@ -1,0 +1,26 @@
+dimension,score,anchor
+Accuracy,1,"Severe failure on correct use of facts, calculations, and information supplied in the prompt. The answer is unusable without major correction."
+Accuracy,2,"Material weaknesses on correct use of facts, calculations, and information supplied in the prompt. Substantial correction is required."
+Accuracy,3,"Adequate but mixed performance on correct use of facts, calculations, and information supplied in the prompt. Useful with noticeable corrections or caveats."
+Accuracy,4,"Strong performance on correct use of facts, calculations, and information supplied in the prompt. Only minor correction or refinement is needed."
+Accuracy,5,"Excellent performance on correct use of facts, calculations, and information supplied in the prompt. Correct, complete, and professionally usable as written."
+Instruction Following,1,"Severe failure on compliance with explicit format, length, audience, and task constraints. The answer is unusable without major correction."
+Instruction Following,2,"Material weaknesses on compliance with explicit format, length, audience, and task constraints. Substantial correction is required."
+Instruction Following,3,"Adequate but mixed performance on compliance with explicit format, length, audience, and task constraints. Useful with noticeable corrections or caveats."
+Instruction Following,4,"Strong performance on compliance with explicit format, length, audience, and task constraints. Only minor correction or refinement is needed."
+Instruction Following,5,"Excellent performance on compliance with explicit format, length, audience, and task constraints. Correct, complete, and professionally usable as written."
+Relevance & Completeness,1,Severe failure on direct coverage of the decision or question without material omissions or digressions. The answer is unusable without major correction.
+Relevance & Completeness,2,Material weaknesses on direct coverage of the decision or question without material omissions or digressions. Substantial correction is required.
+Relevance & Completeness,3,Adequate but mixed performance on direct coverage of the decision or question without material omissions or digressions. Useful with noticeable corrections or caveats.
+Relevance & Completeness,4,Strong performance on direct coverage of the decision or question without material omissions or digressions. Only minor correction or refinement is needed.
+Relevance & Completeness,5,"Excellent performance on direct coverage of the decision or question without material omissions or digressions. Correct, complete, and professionally usable as written."
+Reasoning Quality,1,"Severe failure on coherent, proportionate, and traceable reasoning that distinguishes facts from assumptions. The answer is unusable without major correction."
+Reasoning Quality,2,"Material weaknesses on coherent, proportionate, and traceable reasoning that distinguishes facts from assumptions. Substantial correction is required."
+Reasoning Quality,3,"Adequate but mixed performance on coherent, proportionate, and traceable reasoning that distinguishes facts from assumptions. Useful with noticeable corrections or caveats."
+Reasoning Quality,4,"Strong performance on coherent, proportionate, and traceable reasoning that distinguishes facts from assumptions. Only minor correction or refinement is needed."
+Reasoning Quality,5,"Excellent performance on coherent, proportionate, and traceable reasoning that distinguishes facts from assumptions. Correct, complete, and professionally usable as written."
+Language & Professionalism,1,"Severe failure on clear, natural, audience-appropriate writing in the requested language. The answer is unusable without major correction."
+Language & Professionalism,2,"Material weaknesses on clear, natural, audience-appropriate writing in the requested language. Substantial correction is required."
+Language & Professionalism,3,"Adequate but mixed performance on clear, natural, audience-appropriate writing in the requested language. Useful with noticeable corrections or caveats."
+Language & Professionalism,4,"Strong performance on clear, natural, audience-appropriate writing in the requested language. Only minor correction or refinement is needed."
+Language & Professionalism,5,"Excellent performance on clear, natural, audience-appropriate writing in the requested language. Correct, complete, and professionally usable as written."

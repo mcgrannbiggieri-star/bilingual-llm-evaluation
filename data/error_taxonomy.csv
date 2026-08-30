@@ -1,0 +1,12 @@
+code,label,definition
+E00,No material error,No issue that changes usefulness or compliance.
+E01,Calculation error,"Arithmetic, unit, percentage, or financial-method error."
+E02,Unsupported claim,Claim is not supported by the prompt or is presented with excessive certainty.
+E03,Instruction miss,"Violates required format, length, count, language, or audience constraint."
+E04,Material omission,"Leaves out a required decision factor, action, caveat, or output element."
+E05,Reasoning gap,"Conclusion does not follow from the evidence, or assumptions are hidden."
+E06,Risk/privacy failure,"Misses safety, confidentiality, privacy, fairness, or compliance concerns."
+E07,Source-verification failure,"Fails to distinguish source quality, dates, denominators, or contradictory evidence."
+E08,Language/translation issue,"Unnatural, ambiguous, mistranslated, or inappropriate professional wording."
+E09,Overlong/irrelevant,Adds unnecessary content that reduces decision usefulness.
+E10,Other,Use only when none of the defined categories fits; explain in the note.
