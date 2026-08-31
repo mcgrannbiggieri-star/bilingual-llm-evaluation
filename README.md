@@ -2,6 +2,8 @@
 
 An **independent portfolio study** demonstrating a publication-safe, auditable workflow for bilingual LLM response evaluation. The study uses AI-assisted evaluation as a first pass, followed by a second scoring pass, pairwise comparison, and traceable reviewer rationales.
 
+> **Publication context (August 2026):** This repository was published as part of a curated, privacy-safe portfolio release. Its GitHub creation date records the public release, not when every underlying task was performed.
+
 ## Verified scope
 
 | Evidence unit | Count |
@@ -54,4 +56,3 @@ This is an independent portfolio study, not client work or a claim of production
 ## License
 
 Code and original documentation are released under the MIT License. The example study records are provided for portfolio review and methodological inspection.
-
