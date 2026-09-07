@@ -17,6 +17,8 @@ An **independent portfolio study** demonstrating a publication-safe, auditable w
 
 Each prompt instance has two candidate responses. Every response is reviewed in two scoring runs across five rubric dimensions: factuality/accuracy, instruction following, relevance and completeness, reasoning quality, and language quality. Safety issues are recorded through the error taxonomy and reviewer rationale where applicable.
 
+The study contains 120 unique model responses. Reviewing each response in two independent evaluation runs produces 240 evaluation records and 1,200 dimension-level scores; these are review actions, not 240 unique responses.
+
 ## What this demonstrates
 
 - Controlled bilingual prompt and response organization
