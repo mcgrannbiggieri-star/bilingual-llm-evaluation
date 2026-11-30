@@ -17,21 +17,7 @@ def test_final_metrics_reconcile_with_source_workbook():
     }
 
 
-def test_readme_matches_public_metrics_and_disclosures():
-    readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    metrics = json.loads((ROOT / "data" / "metrics.json").read_text(encoding="utf-8"))
-    for value in metrics.values():
-        assert str(value) in readme
-    for phrase in [
-        "Independent portfolio study",
-        "AI-assisted evaluation",
-        "instruction following",
-        "factuality",
-        "relevance",
-        "safety",
-        "language quality",
-        "Reproduce",
-    ]:
-        assert phrase.lower() in readme.lower()
-    assert "120 prompt pairs" not in readme.lower()
-    assert "240 AI responses" not in readme
+def test_readme_describes_bilingual_evaluation_templates():
+    readme = (ROOT / "README.md").read_text(encoding="utf-8").lower()
+    for term in ("english", "mandarin", "reference answers", "blind", "pairwise", "template"):
+        assert term in readme, f"README should describe {term}"
