@@ -1,5 +1,7 @@
 # Bilingual LLM Evaluation
 
+> **Related experience:** Multi-turn chatbot response evaluation, April–November 2024.<br>**Bilingual portfolio study first published:** August 31, 2026.
+
 An independent portfolio study with paired English and Mandarin business tasks, reference answers, and a workflow for assessing LLM responses.
 
 > **Publication context (August 2026):** This repository was published as part of a curated, privacy-safe portfolio release. Its GitHub creation date records the public release.
